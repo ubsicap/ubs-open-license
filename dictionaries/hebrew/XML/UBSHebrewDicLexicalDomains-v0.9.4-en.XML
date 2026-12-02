@@ -138,7 +138,7 @@
       </SemanticDomainLocalization>
     </SemanticDomainLocalizations>
     <Level>4</Level>
-    <Prototype>עֹוף</Prototype>
+    <Prototype>עוֹף</Prototype>
     <Reference />
     <Code>001001002005</Code>
     <HasSubDomains>false</HasSubDomains>
@@ -1594,7 +1594,7 @@
       </SemanticDomainLocalization>
     </SemanticDomainLocalizations>
     <Level>4</Level>
-    <Prototype>חֹומָה</Prototype>
+    <Prototype>חוֹמָה</Prototype>
     <Reference />
     <Code>001003002015</Code>
     <HasSubDomains>false</HasSubDomains>

@@ -43,8 +43,10 @@ version 0.9.4 - cleaned up version
 UPDATES GREEK DICTIONARY:
 
 version 1.0 - first release
+version 1.1 - cleaned up version
 
-[cc-by-sa]: http://creativecommons.org/licenses/by-sa/4.0/
+[cc-by-sa][cc-by-sa]: http://creativecommons.org/licenses/by-sa/4.0/
+
 [cc-by-sa-image]: https://licensebuttons.net/l/by-sa/4.0/88x31.png
 [cc-by-sa-shield]: https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg
 [cc-by-sa]: http://creativecommons.org/licenses/by-sa/4.0/
