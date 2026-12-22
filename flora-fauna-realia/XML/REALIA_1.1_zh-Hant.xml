@@ -193,7 +193,7 @@
         <SubHeading />
         <LanguageSets />
         <Paragraphs>
-          <Paragraph>軛是一根木杆或一個木架子，通常架在兩頭役畜的脖子上，將其連在一起，這樣牲畜就可以更有效率地一起拉犁、拉脫粒板、拉耙或拉車。另外也有人背的軛，但通常是給一個人使用的索具。</Paragraph>
+          <Paragraph><Image Id="WEB-0931_yokedoxen" />軛是一根木杆或一個木架子，通常架在兩頭役畜的脖子上，將其連在一起，這樣牲畜就可以更有效率地一起拉犁、拉脫粒板、拉耙或拉車。另外也有人背的軛，但通常是給一個人使用的索具。</Paragraph>
           <Paragraph>———</Paragraph>
         </Paragraphs>
       </Section>
@@ -219,6 +219,12 @@
           <Paragraph>在<s>L07103302700002</s> 中，負軛意指戴著特製的「索具」或「項圈」。這是一種套在脖子上的繩子、皮條、藤條或木製物品，軛就連接在這個物品上面。在這節經文中，它與控制牲畜的動作有關，因此<a>ITCL</a> 將這個詞譯為「韁繩」。在<s>L07100602400026 L07100602900022</s> 中，<i>kloios</i> 是一個象徵。在許多語言中，可以保留鎖鏈和軛等詞語。然而，如果某種語言不允許這樣使用，那麼可以譯成「讓你的所有行為都受智慧管治」（6:24），以及「如果你讓智慧管治你，你就會保有平安，你就能掌管發生在你身上的事」（6:29）。</Paragraph>
         </Paragraphs>
         <BibleImages>
+          <BibleImage Id="WEB-0931_yokedoxen">
+            <FileName>WEB-0931_yokedoxen.jpg</FileName>
+            <Collection>WEB</Collection>
+            <Copyright>© Wikimedia Commons</Copyright>
+            <Caption>軛牛</Caption>
+          </BibleImage>
           <BibleImage Id="WEB-0316_slaves_in_yokes">
             <FileName>WEB-0316_slaves_in_yokes.jpg</FileName>
             <Collection>WEB</Collection>
@@ -1179,7 +1185,7 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
         <LanguageSets />
         <Paragraphs>
           <Paragraph>
-            <Image Id="WEB-0329_hoe_blade_roman" />叉是由鐵製叉頭和一根木柄組成，鐵頭有兩個或三個尖齒，連接在木柄的末端，總長約1—1.3米（3—4英呎）。</Paragraph>
+            <Image Id="UBS-0008_fork" />叉是由鐵製叉頭和一根木柄組成，鐵頭有兩個或三個尖齒，連接在木柄的末端，總長約1—1.3米（3—4英呎）。</Paragraph>
           <Paragraph>———</Paragraph>
         </Paragraphs>
       </Section>
@@ -1200,11 +1206,11 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
           <Paragraph>參閱上面關於<s>H00901302001000 H00901302101000</s> 的討論。</Paragraph>
         </Paragraphs>
         <BibleImages>
-          <BibleImage Id="WEB-0329_hoe_blade_roman">
-            <FileName>WEB-0329_hoe_blade_roman.jpg</FileName>
-            <Collection>WEB</Collection>
-            <Copyright>© Giovanni Dall'Orto, Attribution, via Wikimedia Commons</Copyright>
-            <Caption>鋤頭刀片（羅馬式）</Caption>
+          <BibleImage Id="UBS-0008_fork">
+            <FileName>UBS-0008_fork.jpg</FileName>
+            <Collection>UBS</Collection>
+            <Copyright>© Deutsche Bibelgesellschaft, Stuttgart by United Bible Societies</Copyright>
+            <Caption>三齒叉頭</Caption>
           </BibleImage>
         </BibleImages>
       </Section>
@@ -2132,7 +2138,6 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
           <Paragraph>翻譯者沒有必要為了在目標語言中充分翻譯「手拋網」這個詞，而絞盡腦汁地表達出這種撒網方式的所有細節。重點是說明這種網是被拋出去的，而不是以拖拉的方式使用。有些語言沒有表示各種漁網的詞語，那麼可以用「網」這個統稱。</Paragraph>
           <Paragraph>希伯來文<i>resheth</i> 通常用來指捕捉野獸或鳥類的網（參<l>1.4.2 網、網羅 (net)&lt;REALIA:1.4.2&gt;</l> ）。在<s>H02603200300018</s> 中，這個詞與希伯來文<i>cherem</i> 平行使用；<i>cherem</i> 意指「拖網」（參<l>1.3.1.2 拖網、圍網 (dragnet, seine)&lt;REALIA:1.3.1.2&gt;</l> ）。與<i>resheth</i> 相關的希伯來文動詞的意思是「投擲」或「展開」，這個動作與手拋網有關，因此這裡包含了這個希伯來文詞語。大多數譯本都認為這節經文的語境是釣魚而不是狩獵。但是，多數譯本選擇使用「網」的統稱，而沒有嘗試指明是哪種類型的漁網。</Paragraph>
           <Paragraph>
-            <Image Id="WEB-0335_drag_net" />
             <s>H03500101500022 H03500101600018</s> ：這兩節經文中出現了兩個表示網的詞語（關於另一種網的討論，參<l>1.3.1.2 拖網、圍網 (dragnet, seine)&lt;REALIA:1.3.1.2&gt;</l> ）。如果目標文化對於不同種類的漁網非常熟悉，翻譯者可以毫不費力地翻譯這些詞。如果不是，那麼最好使用一個統稱來翻譯這兩種漁網（<a>GNT</a> 譯作“nets”「網」）。</Paragraph>
           <Paragraph>
             <s>G04302100301000</s> ：當彼得說「我打魚去」（<a>GNT</a> 直譯），有些語言需要明確說明打魚的方式；例如，彼得是使用魚鈎魚線，還是用陷阱，還是用網。聖經時期最常見的捕魚方法是用網，並且這裡就是這個意思。</Paragraph>
@@ -2149,12 +2154,6 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
             <Collection>WEB</Collection>
             <Copyright>© Free Bible Images © David Padfield</Copyright>
             <Caption>漁夫拉起用網撈獲的魚</Caption>
-          </BibleImage>
-          <BibleImage Id="WEB-0335_drag_net">
-            <FileName>WEB-0335_drag_net.png</FileName>
-            <Collection>WEB</Collection>
-            <Copyright>George Louis Faber, Public domain, via Wikimedia Commons</Copyright>
-            <Caption>正在拉網的人</Caption>
           </BibleImage>
         </BibleImages>
       </Section>
@@ -2189,7 +2188,7 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
         <SubHeading />
         <LanguageSets />
         <Paragraphs>
-          <Paragraph>拖網是垂直懸掛在水中的一張很長的網，上邊緣有浮子，下邊緣有重物。</Paragraph>
+          <Paragraph><Image Id="WEB-0335_drag_net" />拖網是垂直懸掛在水中的一張很長的網，上邊緣有浮子，下邊緣有重物。</Paragraph>
           <Paragraph>———</Paragraph>
         </Paragraphs>
       </Section>
@@ -2212,6 +2211,14 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
           <Paragraph>
             <s>H03500101500014 H03500101600010 H03500101700010</s> ：參<l>1.3.1.1 手拋網 (casting net)&lt;REALIA:1.3.1.1&gt;</l> 中的註解。</Paragraph>
         </Paragraphs>
+        <BibleImages>
+          <BibleImage Id="WEB-0335_drag_net">
+            <FileName>WEB-0335_drag_net.png</FileName>
+            <Collection>WEB</Collection>
+            <Copyright>George Louis Faber, Public domain, via Wikimedia Commons</Copyright>
+            <Caption>正在拉網的人</Caption>
+          </BibleImage>
+        </BibleImages>
       </Section>
     </Sections>
   </ThemLex_Entry>
@@ -4093,7 +4100,7 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
         <SubHeading />
         <LanguageSets />
         <Paragraphs>
-          <Paragraph>在上面提到的大多數經文中，法碼是確定某物應付款項的一種方法；意思是說，它們是完成商業交易的工具。因此，有些經文只需要暗示出法碼即可；例如，<s>H02001601100018</s> 可譯成「我們做生意時欺騙人，耶和華不喜悅這事」（<a>CEV</a> 直譯）。</Paragraph>
+          <Paragraph><Image Id="OAI-0084_shekel_weight" />在上面提到的大多數經文中，法碼是確定某物應付款項的一種方法；意思是說，它們是完成商業交易的工具。因此，有些經文只需要暗示出法碼即可；例如，<s>H02001601100018</s> 可譯成「我們做生意時欺騙人，耶和華不喜悅這事」（<a>CEV</a> 直譯）。</Paragraph>
           <Paragraph>雖然希伯來文<i>’even</i> 的字面意思是「石頭」，但在上面列出的經文中，翻譯者如果決定指出實際的物品，通常最好將<i>’even</i> 譯為「法碼」。</Paragraph>
         </Paragraphs>
         <BibleImages>
@@ -4102,6 +4109,12 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
             <Collection>WEB</Collection>
             <Copyright>© Chamberi, CC BY-SA 3.0, via Wikimedia Commons</Copyright>
             <Caption>石頭法碼</Caption>
+          </BibleImage>
+          <BibleImage Id="OAI-0084_shekel_weight">
+            <FileName>OAI-0084_shekel_weight.png</FileName>
+            <Collection>OPEN-AI</Collection>
+            <Copyright>Image generated by ChatGPT using OpenAI technology</Copyright>
+            <Caption>刻有舍客勒符號的一舍客勒石法碼</Caption>
           </BibleImage>
         </BibleImages>
       </Section>
@@ -5427,7 +5440,7 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
         <LanguageSets />
         <Paragraphs>
           <Paragraph>
-            <Image Id="WEB-0363_crown" />在正式的場合，統治者坐在寶座上，接待外國要人、宣佈審判，或者製定和宣佈國家的重大決策。</Paragraph>
+            在正式的場合，統治者坐在寶座上，接待外國要人、宣佈審判，或者製定和宣佈國家的重大決策。</Paragraph>
           <Paragraph>———</Paragraph>
         </Paragraphs>
       </Section>
@@ -5445,12 +5458,6 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
             <Collection>WEB</Collection>
             <Copyright>© درفش کاویانی, CC BY-SA 3.0, via Wikimedia Commons</Copyright>
             <Caption>大流士坐在波斯波利斯（Persepolis）王座上的浮雕</Caption>
-          </BibleImage>
-          <BibleImage Id="WEB-0363_crown">
-            <FileName>WEB-0363_crown.jpg</FileName>
-            <Collection>WEB</Collection>
-            <Copyright>© Einsamer Schütze, via Wikimedia Commons</Copyright>
-            <Caption>由下埃及的蠍形冠和上埃及的瓶形冠合成的雙疊冠冕</Caption>
           </BibleImage>
         </BibleImages>
       </Section>
@@ -5515,7 +5522,7 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
         <Paragraphs>
           <Paragraph>
             <Image Id="WEB-0943_crown_king" />王冠是國王或王后佩戴的一種頭飾，作為王室的標誌。</Paragraph>
-          <Paragraph>———</Paragraph>
+          <Paragraph><Image Id="WEB-0363_crown" />———</Paragraph>
         </Paragraphs>
       </Section>
       <Section Type="entry" Content="translation">
@@ -5538,6 +5545,12 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
             <Collection>WEB</Collection>
             <Copyright>© CNG Wikimedia Commons</Copyright>
             <Caption>戴王冠的國王</Caption>
+          </BibleImage>
+          <BibleImage Id="WEB-0363_crown">
+            <FileName>WEB-0363_crown.jpg</FileName>
+            <Collection>WEB</Collection>
+            <Copyright>© Einsamer Schütze, via Wikimedia Commons</Copyright>
+            <Caption>由下埃及的蠍形冠和上埃及的瓶形冠合成的雙疊冠冕</Caption>
           </BibleImage>
           <BibleImage Id="WEB-0963_crown_thorns">
             <FileName>WEB-0963_crown_thorns.jpg</FileName>
@@ -8830,7 +8843,7 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
         <SubHeading />
         <LanguageSets />
         <Paragraphs>
-          <Paragraph>攻城營壘是用木杆或木樁構築的一道柵欄，用來加固塹壕。有時，這種營壘會用泥土或石頭加固或建造。</Paragraph>
+          <Paragraph><Image Id="OAI-0085_siege_wall" />攻城營壘是用木杆或木樁構築的一道柵欄，用來加固塹壕。有時，這種營壘會用泥土或石頭加固或建造。</Paragraph>
           <Paragraph>———</Paragraph>
         </Paragraphs>
       </Section>
@@ -8850,6 +8863,14 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
         <Paragraphs>
           <Paragraph>上列部分經文中的希伯來文詞語可以譯成「厚牆」或「堅固的柵欄」。</Paragraph>
         </Paragraphs>
+        <BibleImages>
+          <BibleImage Id="OAI-0085_siege_wall">
+            <FileName>OAI-0085_siege_wall.png</FileName>
+            <Collection>OPEN-AI</Collection>
+            <Copyright>Image generated by ChatGPT using OpenAI technology</Copyright>
+            <Caption>圍繞設防城的木樁攻城營壘</Caption>
+          </BibleImage>
+        </BibleImages>
       </Section>
     </Sections>
   </ThemLex_Entry>
@@ -15593,7 +15614,7 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
             <Image Id="UBS-0024_shelter" />另一方面，許多語言都有這樣一個詞語，表示與希伯來文<i>sukah</i> 所指幾乎完全相同的一種構築物，不過這種構築物通常指的是普通的居所，而不是臨時或可移動的居所。這裡，翻譯者需要找到一個表示臨時或可移動住所的詞。然而，翻譯者應該盡量避免使用「帳棚」一詞，因為帳棚雖然可以移動，卻是許多聖經人物的固定住所（參<l>3.2 帳棚 (tent)&lt;REALIA:3.2&gt;</l> ）。很多時候，農夫也會使用這些臨時住所，比如在白天遮蔭，以及在田裡過夜以保護農作物不受猴子或其他野獸的破壞。還有，牧民在四處遷徙牧放畜群時，可能也會使用這種構築物。</Paragraph>
           <Paragraph>如果目標語言沒有合適的對等詞，可使用描述性的短語，如「臨時小屋」或「臨時住所」。</Paragraph>
           <Paragraph>
-            <Image Id="PTZ-0076_synagogue_nazareth_inside" />在<s>H01002201200010</s> 、<s>H01803602900014</s> 、<s>H01901801200010</s> （《和》18:11）、<s>H01902700500008</s> 和<s>H01903102100020</s> （《和》31:20）中，希伯來文<i>sukah</i> 一詞象徵上帝的居所。</Paragraph>
+            在<s>H01002201200010</s> 、<s>H01803602900014</s> 、<s>H01901801200010</s> （《和》18:11）、<s>H01902700500008</s> 和<s>H01903102100020</s> （《和》31:20）中，希伯來文<i>sukah</i> 一詞象徵上帝的居所。</Paragraph>
           <Paragraph>
             <s>H03000901100016</s> ：希伯來文<i>sukah</i> 一詞在這裡與大衛王國作比較。可以肯定的是，它們之間的相似之處就在「倒塌」（“fallen”；<a>RSV</a> ）一詞中。大衛王國在當時已被毀滅、倒塌，就如一座已經傾倒的老舊建築。「大衛的王國」（<a>GNT</a> 直譯）指的是處於政治和軍事力量巔峰的以色列人。在英文中，這裡的<i>sukah</i> 譯為「房屋」會更自然；例如，<a>NEB</a> 英文意為，「在那日，我必重建大衛倒塌的房屋……。」<a>GNT</a> 的譯法則在各個方面都清楚說明了該比較，這也是大多數譯本都應該做到的：英文意為：「耶和華說，『日子將到，那時我必復興大衛的王國，它好像一座倒塌、變成廢墟的房屋。我必修造它的城牆，使它復原。我必重建這王國，使它像從前那樣。』」</Paragraph>
           <Paragraph>
@@ -15611,12 +15632,6 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
             <Collection>UBS</Collection>
             <Copyright>© Deutsche Bibelgesellschaft, Stuttgart by United Bible Societies</Copyright>
             <Caption>守望人的遮蔽處</Caption>
-          </BibleImage>
-          <BibleImage Id="PTZ-0076_synagogue_nazareth_inside">
-            <FileName>PTZ-0076_synagogue_nazareth_inside.jpg</FileName>
-            <Collection>PRITZ</Collection>
-            <Copyright>© Ray Pritz by United Bible Societies</Copyright>
-            <Caption>仿建的拿撒勒猶太會堂內部</Caption>
           </BibleImage>
         </BibleImages>
       </Section>
@@ -15660,7 +15675,7 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
         <Paragraphs>
           <Paragraph>
             <Image Id="PTZ-0077_synagogue_nazareth_outside" />猶太會堂是一個用於集會的建築物，猶太人在裡面進行各種宗教活動，如敬拜和教導律法等。在新約時期，猶太會堂並不大，通常比一個家大不了多少。</Paragraph>
-          <Paragraph>———</Paragraph>
+          <Paragraph><Image Id="PTZ-0076_synagogue_nazareth_inside" />———</Paragraph>
         </Paragraphs>
       </Section>
       <Section Type="entry" Content="translation">
@@ -15679,6 +15694,12 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
             <Collection>PRITZ</Collection>
             <Copyright>© Ray Pritz by United Bible Societies</Copyright>
             <Caption>仿建的拿撒勒猶太會堂</Caption>
+          </BibleImage>
+          <BibleImage Id="PTZ-0076_synagogue_nazareth_inside">
+            <FileName>PTZ-0076_synagogue_nazareth_inside.jpg</FileName>
+            <Collection>PRITZ</Collection>
+            <Copyright>© Ray Pritz by United Bible Societies</Copyright>
+            <Caption>仿建的拿撒勒猶太會堂內部</Caption>
           </BibleImage>
         </BibleImages>
       </Section>
@@ -23920,7 +23941,6 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
           <Paragraph>在有些經文中，翻譯者需要清楚說明戴在頭上的花環的意義，例如譯成「表示勝利的花環」。如果僅僅把「花環」描述為「一圈葉子」，就很難充分表達出它的文化意義。為了清楚表達花環的文化涵義，可能需要添加一個旁註。</Paragraph>
           <Paragraph>在有些語言中，「王冠」一詞只是王權統治的象徵，而不是表示對勝利的獎賞。因此，在有些經文中，將「王冠」翻譯成「獎品」或「獎賞」可能更好；例如，<s>G05900101200022</s> 有一個希臘文短語的字面意思是，「他必得到生命的冠冕」（“he will receive the crown of life”，<a>RSV</a> ），由於上下文不涉及王權統治，所以<a>CEV</a> 將其譯為“He will reward you with a glorious life”（英文直譯：「他將賞賜你一個榮耀的生命」）。</Paragraph>
           <Paragraph>
-            <Image Id="WEB-0504_garland" />
             <s>G05000400100018</s> ：保羅在這裡稱腓立比教會為「我的冠冕」。在有些語言中，翻譯者可以保留這個比喻，譯成「你們就像我頭上的冠冕」。但是，這種譯法有時會被誤解；例如，讀者可能將其理解為「你們是我頭上的重物」，即一種精神負擔。另外，翻譯者也可以譯成「我為你們感到驕傲!」（“how proud I am of you!”，<a>GNT</a> ），「我總是很樂意告訴別人關於你們的事」，以及「我常為你們誇口」。對於字面義為「我的喜樂和冠冕」這個表達，<a>CEV</a> 找到了一個非常相近的英文慣用語：“You are my pride and joy”（英文直譯：「你們是我的驕傲和喜樂」）。</Paragraph>
         </Paragraphs>
         <BibleImages>
@@ -23929,12 +23949,6 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
             <Collection>WEB</Collection>
             <Copyright>Public Domain Wikimedia Commons</Copyright>
             <Caption>頭戴花環的男人</Caption>
-          </BibleImage>
-          <BibleImage Id="WEB-0504_garland">
-            <FileName>WEB-0504_garland.jpg</FileName>
-            <Collection>WEB</Collection>
-            <Copyright>Metropolitan Museum of Art, Public domain</Copyright>
-            <Caption>來自范尼烏斯-辛尼斯托（P. Fannius Synistor）別墅L廳西牆的壁畫（博斯科雷亞萊（Boscoreale），羅馬，約公元前50-40年）</Caption>
           </BibleImage>
         </BibleImages>
       </Section>
@@ -23971,7 +23985,7 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
         <SubHeading />
         <LanguageSets />
         <Paragraphs>
-          <Paragraph>花冠是古代異教神明崇拜儀式的重要用品。比如在<s>G04401401300026</s> 中提到，人們把花披覆在準備獻祭的牲畜身上。</Paragraph>
+          <Paragraph><Image Id="WEB-0504_garland" />花冠是古代異教神明崇拜儀式的重要用品。比如在<s>G04401401300026</s> 中提到，人們把花披覆在準備獻祭的牲畜身上。</Paragraph>
           <Paragraph>———</Paragraph>
         </Paragraphs>
       </Section>
@@ -23982,6 +23996,14 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
         <Paragraphs>
           <Paragraph>在<s>G04401401300026</s> 中，「花冠」可以譯為「葉子做成的圓」、「花朵做成的環」，或「花朵做成的圈」。</Paragraph>
         </Paragraphs>
+        <BibleImages>
+          <BibleImage Id="WEB-0504_garland">
+            <FileName>WEB-0504_garland.jpg</FileName>
+            <Collection>WEB</Collection>
+            <Copyright>Metropolitan Museum of Art, Public domain</Copyright>
+            <Caption>來自范尼烏斯-辛尼斯托（P. Fannius Synistor）別墅L廳西牆的壁畫（博斯科雷亞萊（Boscoreale），羅馬，約公元前50-40年）</Caption>
+          </BibleImage>
+        </BibleImages>
       </Section>
     </Sections>
   </ThemLex_Entry>
@@ -24530,7 +24552,7 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
           <Paragraph>
             <Image Id="OAI-0062_stringed_instruments" />許多樂器是把弦繃緊在共鳴箱上方，或連接到共鳴箱上，然後撥動弦使其振動，樂器便發出聲音。</Paragraph>
           <Paragraph>
-            <Image Id="OAI-0062_stringed_instruments" />聖經中提到的各種弦樂器的辨識存在相當大的不確定性。另外，希伯來文<i>nevel</i> 和<i>kinor</i> 經常互換使用或平行出現（參<s>H00901000501000</s> ；<s>H01000600501000</s> ；<s>H01903300201000</s> ，<s>H01905700901000</s> ［《和》57:8］，<s>H01907102201000</s> ，<s>H01908100301000</s> ［《和》81:2］，<s>H01909200401000</s> ［《和》92:3］，<s>H01910800301000</s> ［《和》108:2］，<s>H01915000301000</s> 等），進一步增加了確認的難度。這兩種樂器可能都是指里拉琴，只是大小不同，<i>kinor</i> 較小。我們很難明確區分<i>nevel</i> 和<i>kinor</i> ，兩者主要的區別可能是共鳴箱的厚度，<i>nevel</i> 可能更厚一些。有關這些弦樂器的進一步討論，參閱布朗（Braun）、拉威爾格倫（Lawergren，第55頁）和奧康奈爾（O’Connell）的著作。</Paragraph>
+            <Image Id="WEB-0509_stringed_instruments" /><Image Id="OAI-0062_stringed_instruments" />聖經中提到的各種弦樂器的辨識存在相當大的不確定性。另外，希伯來文<i>nevel</i> 和<i>kinor</i> 經常互換使用或平行出現（參<s>H00901000501000</s> ；<s>H01000600501000</s> ；<s>H01903300201000</s> ，<s>H01905700901000</s> ［《和》57:8］，<s>H01907102201000</s> ，<s>H01908100301000</s> ［《和》81:2］，<s>H01909200401000</s> ［《和》92:3］，<s>H01910800301000</s> ［《和》108:2］，<s>H01915000301000</s> 等），進一步增加了確認的難度。這兩種樂器可能都是指里拉琴，只是大小不同，<i>kinor</i> 較小。我們很難明確區分<i>nevel</i> 和<i>kinor</i> ，兩者主要的區別可能是共鳴箱的厚度，<i>nevel</i> 可能更厚一些。有關這些弦樂器的進一步討論，參閱布朗（Braun）、拉威爾格倫（Lawergren，第55頁）和奧康奈爾（O’Connell）的著作。</Paragraph>
         </Paragraphs>
         <BibleImages>
           <BibleImage Id="OAI-0062_stringed_instruments">
@@ -24542,6 +24564,12 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
             <FileName>OAI-0062_stringed_instruments.png</FileName>
             <Collection>OPEN-AI</Collection>
             <Copyright>Image generated by ChatGPT using OpenAI technology</Copyright>
+          </BibleImage>
+          <BibleImage Id="WEB-0509_stringed_instruments">
+            <FileName>WEB-0509_stringed_instruments.jpg</FileName>
+            <Collection>WEB</Collection>
+            <Copyright>Encyclopaedia Biblica, 1903, Public domain, via archive.org</Copyright>
+            <Caption>一支埃及樂隊彈奏各種弦樂器</Caption>
           </BibleImage>
         </BibleImages>
       </Section>
@@ -27131,7 +27159,7 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
         <LanguageSets />
         <Paragraphs>
           <Paragraph>
-            <Image Id="WEB-0527_bread_tandir" />「個」是餅的量詞。餅一般是扁圓形的，大約有手指張開後的一隻手那麼大。不過，餅的大小和形狀可能有很大的差別。經文提到有三種餅：第一種小餅和今天的麵包卷或餅乾類似；第二種餅大又圓；第三種餅扁而薄，用來像勺子一樣舀食物吃。一般來說，比較富有的人吃小麥做的餅，窮人吃大麥做的餅（<s>H00700701300036</s> ；<s>G04300600700014</s> ）。</Paragraph>
+            <Image Id="OAI-0069_flatbread" /><Image Id="WEB-0527_bread_tandir" />「個」是餅的量詞。餅一般是扁圓形的，大約有手指張開後的一隻手那麼大。不過，餅的大小和形狀可能有很大的差別。經文提到有三種餅：第一種小餅和今天的麵包卷或餅乾類似；第二種餅大又圓；第三種餅扁而薄，用來像勺子一樣舀食物吃。一般來說，比較富有的人吃小麥做的餅，窮人吃大麥做的餅（<s>H00700701300036</s> ；<s>G04300600700014</s> ）。</Paragraph>
           <Paragraph>———</Paragraph>
         </Paragraphs>
       </Section>
@@ -27147,6 +27175,13 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
           <Paragraph>聖餅、陳設餅、供餅：參<l>4.3.5.1 供餅 (consecrated bread, bread of the presence, showbread)&lt;REALIA:4.3.5.1&gt;</l> 。</Paragraph>
         </Paragraphs>
         <BibleImages>
+          <BibleImage Id="OAI-0069_flatbread">
+            <FileName>OAI-0069_flatbread.png</FileName>
+            <Collection>OPEN-AI</Collection>
+            <Copyright>Image generated by ChatGPT using OpenAI technology</Copyright>
+            <Caption>
+            </Caption>
+          </BibleImage>
           <BibleImage Id="WEB-0527_bread_tandir">
             <FileName>WEB-0527_bread_tandir.jpg</FileName>
             <Collection>WEB</Collection>
@@ -28638,7 +28673,7 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
         </LanguageSets>
         <Paragraphs>
           <Paragraph>希伯來文<i>sheqel</i> 意為「重量」，古以色列的稱重就是基於這個單位。</Paragraph>
-          <Paragraph>弗賴伊（Fry）認為，舍客勒分三個不同的時期：（1）整個大衛時期，类似新約時期的得拿利，等於一天的工資；（2）從所羅門時期到被擄，舍客勒為此前數值的1/10；（3）從被擄開始，舍客勒再次貶值，因此一天的工資為20舍客勒（等於1達利克）。在舊約時期，「舍客勒」一詞是指金錢，經文可以按照「舍客勒」的意思區分如下：</Paragraph>
+          <Paragraph><Image Id="OAI-0084_shekel_weight" />弗賴伊（Fry）認為，舍客勒分三個不同的時期：（1）整個大衛時期，类似新約時期的得拿利，等於一天的工資；（2）從所羅門時期到被擄，舍客勒為此前數值的1/10；（3）從被擄開始，舍客勒再次貶值，因此一天的工資為20舍客勒（等於1達利克）。在舊約時期，「舍客勒」一詞是指金錢，經文可以按照「舍客勒」的意思區分如下：</Paragraph>
           <Paragraph>1天的工資為1舍客勒：<s>H00102301500012 H00102301600044 H00202103200020 H00403105200036 H00600702100028 H00600702100028 H00900900800032 H00901700500034 H00901700700028 H01001402600054 H01002402400070 H01302102500018</s></Paragraph>
           <Paragraph>1天的工資為10舍客勒：<s>H01200700100034 H01200700100034 H01200701600030 H01200701600030 H01200701800032 H01200701800032 H01201502000040 H01400300900012 H03000800500044</s></Paragraph>
           <Paragraph>1天的工資為20舍客勒：<s>H02403200900042 H02600401000016 H02604501200006 H02604501200006 H02604501200006 H02604501200006</s></Paragraph>
@@ -28646,6 +28681,14 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
           <Paragraph>在下述舊約經文中，「舍客勒」一詞是指雙倍重量（<i>sheqel haqodesh</i> ，字面意為「聖舍客勒」，<a>RSV</a> 將這個詞譯為“shekel of the sanctuary”「聖所的舍客勒」）：<s>H00203001300022 H00203001300022 H00203001300022 H00203001300022 H00203001500026 H00203002400012 H00203802400056 H00203802400056 H00203802500034 H00203802500034 H00203802600014 H00203802600014 H00203802900024 H00300501500052 H00300501500052 H00302700300038 H00302700300038 H00302700400018 H00302700500036 H00302700500036 H00302700600034 H00302700600034 H00302700700032 H00302700700032 H00302701600042 H00302702500012 H00302702500012 H00400304700010 H00400304700010 H00400305000038 H00400701300028 H00400701300032 H00400701900030 H00400701900034 H00400702500026 H00400702500030 H00400703100026 H00400703100030 H00400703700026 H00400703700030 H00400704300026 H00400704300030 H00400704900026 H00400704900030 H00400705500026 H00400705500030 H00400706100026 H00400706100030 H00400706700026 H00400706700030 H00400707300026 H00400707300030 H00400707900026 H00400707900030 H00400708500048 H00400708600024 H00401801600022 H00401801600026</s> 。帳幕中的服事似乎使用一個不同的重量標準。聖經中沒有給出這個標準的準確數值或相對數值，然而許多學者認為，這個重量是日常商業交易所用舍客勒的兩倍。<a>GNT</a> 將「聖所的舍客勒」譯為“according to the official standard”（「按照法定標準」）。不過，最好增加「聖所的……」以進一步澄清。另外，宗教因素可能也很重要，因為這些量度的表達有一定程度的一致性。在<s>H00203001300022</s> 等經文中，表達出於宗教目的而使用特殊重量／數值的其他方法包括：「按照法定標準」（<a>CEV</a> 直譯）、「採用聖所的標準重量」（<a>GW</a> 直譯）、「按照聖所中有效的重量單位」（<a>ITCL</a> 直譯）等。</Paragraph>
           <Paragraph>對於<s>A02700502500016 A02700502700002</s> 中的亞蘭文<i>teqel</i> （提客勒），參上文<l>11.1.4 毗勒斯、烏法珥新（peres, parsin）&lt;REALIA:11.1.4&gt;</l> 關於毗勒斯的討論。</Paragraph>
         </Paragraphs>
+        <BibleImages>
+          <BibleImage Id="OAI-0084_shekel_weight">
+            <FileName>OAI-0084_shekel_weight.png</FileName>
+            <Collection>OPEN-AI</Collection>
+            <Copyright>Image generated by ChatGPT using OpenAI technology</Copyright>
+            <Caption>刻有舍客勒符號的一舍客勒石法碼</Caption>
+          </BibleImage>
+        </BibleImages>
       </Section>
     </Sections>
   </ThemLex_Entry>
@@ -29425,8 +29468,16 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
         <Paragraphs>
           <Paragraph>希伯來文<i>’amah</i> 指肘尖到中指尖之間的距離，約50厘米或18英吋。另外，《以西結書》還提到「長肘」（參上文<l>11.4.1.3 虎口（span）&lt;REALIA:11.4.1.3&gt;</l> 中的「掌」）。</Paragraph>
           <Paragraph>
-            <s>H02604100800034</s> ：這裡的希伯來文本提到一個<i>’amah ’atsilah</i> ，其中<i>’atsilah</i> 一詞有些問題，也許是指長度，也許是與基礎或臺階有關的某物。各譯本一般認為這是一個長度，修飾長度「肘」，譯為「大肘」（“a long cubit”；<a>RSV</a> ）。還有譯本表達這一點的方法是賦予竿以超出人期望的長度，例如「十英呎加半英呎」（<a>NCV</a> 直譯）。如果認為這裡使用非標準肘具有特殊的意義，那麼後面這種譯法是不可取的。</Paragraph>
+            <Image Id="OAI-0083_cubit" /><s>H02604100800034</s> ：這裡的希伯來文本提到一個<i>’amah ’atsilah</i> ，其中<i>’atsilah</i> 一詞有些問題，也許是指長度，也許是與基礎或臺階有關的某物。各譯本一般認為這是一個長度，修飾長度「肘」，譯為「大肘」（“a long cubit”；<a>RSV</a> ）。還有譯本表達這一點的方法是賦予竿以超出人期望的長度，例如「十英呎加半英呎」（<a>NCV</a> 直譯）。如果認為這裡使用非標準肘具有特殊的意義，那麼後面這種譯法是不可取的。</Paragraph>
         </Paragraphs>
+        <BibleImages>
+          <BibleImage Id="OAI-0083_cubit">
+            <FileName>OAI-0083_cubit.png</FileName>
+            <Collection>OPEN-AI</Collection>
+            <Copyright>Image generated by ChatGPT using OpenAI technology</Copyright>
+            <Caption>一肘，從肘部量到中指指尖</Caption>
+          </BibleImage>
+        </BibleImages>
       </Section>
     </Sections>
   </ThemLex_Entry>

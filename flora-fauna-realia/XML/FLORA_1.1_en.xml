@@ -1341,7 +1341,7 @@
           <SubHeading />
           <LanguageSets />
           <Paragraphs>
-            <Paragraph><Image Id="WEB-0663_myrrh_branch"/>The myrtle shrub is an evergreen with fragrant leaves and normally grows to a height of 2–3 meters (7–10 feet). It has leathery, dark green leaves, pretty white flowers, and bluish black berries, which have a sweet smell.</Paragraph>
+            <Paragraph><Image Id="WEB-0667_myrtle_branch"/>The myrtle shrub is an evergreen with fragrant leaves and normally grows to a height of 2–3 meters (7–10 feet). It has leathery, dark green leaves, pretty white flowers, and bluish black berries, which have a sweet smell.</Paragraph>
           </Paragraphs>
         </Section>
         <Section Type="entry" Content="other">
@@ -1370,10 +1370,10 @@
                   <Caption>Myrtle</Caption>
                   <Description />
                 </BibleImage>
-                <BibleImage Type="ILL" Id="WEB-0663_myrrh_branch">
+                <BibleImage Type="ILL" Id="WEB-0667_myrtle_branch">
                   <Collection>WEB</Collection>
                   <Path>marble-images-flora-fauna-realia\FAUNA</Path>
-                  <FileName>WEB-0663_myrrh_branch.jpg</FileName>
+                  <FileName>WEB-0667_myrtle_branch.jpg</FileName>
                   <Copyright>Giancarlo Dessì (Wikimedia Commons)</Copyright>
                   <Definition Id="" LanguageCode="en"></Definition>
                   <Caption>Myrtle branch</Caption>
@@ -10660,7 +10660,7 @@
           <LanguageSets />
           <Paragraphs>
             <Paragraph><Image Id="WEB-0881_tulip"/></Paragraph>
-              <Paragraph><Image Id="PTZ-0133_tulip"/> In <s>02200200100004</s> the woman describes herself as “a rose [<i>chavatseleth</i> in Hebrew] of Sharon, a lily [<i>shushan</i> ] of the valleys.” Sharon is a fertile plain along the Mediterranean coast between Mount Carmel and Joppa. Most botanists agree that the “rose” of Sharon is not a rose, despite persistence of that name to the present time in English versions (for example, <a>RSV</a>, <a>CEV</a>, <a>NIV</a>, <a>NLT</a>, <a>NJB</a>, <a>NJPSV</a>). The Hebrew word <i>chavatselah</i> may be related to the verb <i>batsal</i>, meaning “to form a bulb,” and this has suggested a variety of possibilities that include the crocus, narcissus (daffodil), tulip, and Madonna lily. The unopened flower of these plants is indeed a bulb-shaped bud before it opens up and the petals curve out. The same word is found in <s>02303500100024</s>, where we read that the renewed Israel will “blossom like the <i>chavatseleth</i>.” The parallel reference in <s>02801400600020</s> b (5; “he shall blossom as the <i>shushan</i> ”) might suggest that <i>chavatseleth</i> is clearly synonymous with the true lily. However, we have argued above that <i>shushan</i> may in fact have a general sense (see <l target="FLORA:6.1.3">6.1.3 Lily (white lily, Madonna lily)</l>) and that <i>chavatseleth</i> in <s>02303500100024</s> refers to the narcissus/daffodil (see <l target="FLORA:6.1.3">6.1.3 Narcissus (daffodil)</l>). So in <s>02200200100004</s> we are left with three other possibilities: the saffron crocus, the narcissus/daffodil, and the tulip (either the mountain tulip or the Sharon tulip). (Incidentally, commercial florists have added to the confusion by naming two other species of flower “rose of Sharon.” One is actually a hybiscus; the other, a hypericum.) Following Professor Hareuveni of the Hebrew University and the botanist Moldenke, we favor the Mountain Tulip <i>Tulipa montana</i> for <i>chavatseleth</i> in <s>02200200100004</s>, with the Sharon Tulip <i>Tulipa agenensis</i> as a close second (some botanists hold them to be the same species).</Paragraph>
+              <Paragraph><Image Id="WEB-0882_tulip"/> In <s>02200200100004</s> the woman describes herself as “a rose [<i>chavatseleth</i> in Hebrew] of Sharon, a lily [<i>shushan</i> ] of the valleys.” Sharon is a fertile plain along the Mediterranean coast between Mount Carmel and Joppa. Most botanists agree that the “rose” of Sharon is not a rose, despite persistence of that name to the present time in English versions (for example, <a>RSV</a>, <a>CEV</a>, <a>NIV</a>, <a>NLT</a>, <a>NJB</a>, <a>NJPSV</a>). The Hebrew word <i>chavatselah</i> may be related to the verb <i>batsal</i>, meaning “to form a bulb,” and this has suggested a variety of possibilities that include the crocus, narcissus (daffodil), tulip, and Madonna lily. The unopened flower of these plants is indeed a bulb-shaped bud before it opens up and the petals curve out. The same word is found in <s>02303500100024</s>, where we read that the renewed Israel will “blossom like the <i>chavatseleth</i>.” The parallel reference in <s>02801400600020</s> b (5; “he shall blossom as the <i>shushan</i> ”) might suggest that <i>chavatseleth</i> is clearly synonymous with the true lily. However, we have argued above that <i>shushan</i> may in fact have a general sense (see <l target="FLORA:6.1.3">6.1.3 Lily (white lily, Madonna lily)</l>) and that <i>chavatseleth</i> in <s>02303500100024</s> refers to the narcissus/daffodil (see <l target="FLORA:6.1.3">6.1.3 Narcissus (daffodil)</l>). So in <s>02200200100004</s> we are left with three other possibilities: the saffron crocus, the narcissus/daffodil, and the tulip (either the mountain tulip or the Sharon tulip). (Incidentally, commercial florists have added to the confusion by naming two other species of flower “rose of Sharon.” One is actually a hybiscus; the other, a hypericum.) Following Professor Hareuveni of the Hebrew University and the botanist Moldenke, we favor the Mountain Tulip <i>Tulipa montana</i> for <i>chavatseleth</i> in <s>02200200100004</s>, with the Sharon Tulip <i>Tulipa agenensis</i> as a close second (some botanists hold them to be the same species).</Paragraph>
           </Paragraphs>
         </Section>
         <Section Type="entry" Content="description">
@@ -10696,10 +10696,10 @@
                   <Caption>Tulip</Caption>
                   <Description />
                 </BibleImage>
-                <BibleImage Type="ILL" Id="PTZ-0133_tulip">
-                  <Collection>PRITZ</Collection>
+                <BibleImage Type="ILL" Id="WEB-0882_tulip">
+                  <Collection>WEB</Collection>
                   <Path>marble-images-flora-fauna-realia\FAUNA</Path>
-                  <FileName>PTZ-0133_tulip.jpg</FileName>
+                  <FileName>WEB-0882_tulip.jpg</FileName>
                   <Copyright>Zachi Evenor (Wikimedia Commons)</Copyright>
                   <Definition Id="" LanguageCode="en"></Definition>
                   <Caption>Tulip</Caption>
@@ -10897,7 +10897,7 @@
           <SubHeading />
           <LanguageSets />
           <Paragraphs>
-            <Paragraph><Image Id="PTZ-0102_nettles"/></Paragraph>
+            <Paragraph><Image Id="WEB-0675_nettles"/></Paragraph>
             <Paragraph><Image Id="WEB-0674_nettleball"/> There are thirty to forty-five species of nettles belonging to the family <i>Urtica</i>, which is found mainly in temperate regions of the world. Three are common in Israel and probably were there in Bible times: the Tailed Nettle <i>Urtica caudata</i> (= <i>Urtica membranacea</i>), the Roman Nettle <i>Urtica pilulifera</i> (“little ball nettle”) and the Dwarf Nettle <i>Urtica urens</i> (“burning nettle”). Nettles are mostly perennial plants, with stinging hairs. People who have experienced the sting appreciate that the Hebrew roots <i>s-r-f</i> and <i>ch-r-h</i> both mean “burning” or “scorching.” The Arabic name for one type of nettle is <i>chorreig</i> in Israel and <i>sorbei</i> in Egypt.</Paragraph>
           </Paragraphs>
         </Section>
@@ -10917,10 +10917,10 @@
             <Paragraph>Nettles are found in the Far East, Asia, and Europe, as well as in North America. Translators in those areas may have a special word for them, or they may have a general word for thorns that covers anything with prickles, spikes, needles, or barbs. If transliterations are needed in footnotes, some possibilities are French <i>orties</i>; Portuguese <i>urtiga</i>; Spanish <i>ortiga</i>; and Arabic <i>angura</i>, <i>nabat</i>, <i>akub</i>.</Paragraph>
           </Paragraphs>
               <BibleImages>
-                <BibleImage Type="ILL" Id="PTZ-0102_nettles">
-                  <Collection>PRITZ</Collection>
+                <BibleImage Type="ILL" Id="WEB-0675_nettles">
+                  <Collection>WEB</Collection>
                   <Path>marble-images-flora-fauna-realia\FAUNA</Path>
-                  <FileName>PTZ-0102_nettles.jpg</FileName>
+                  <FileName>WEB-0675_nettles.jpg</FileName>
                   <Copyright>Krzysztof Ziarnek, Kenraiz (Wikimedia Commons)</Copyright>
                   <Definition Id="" LanguageCode="en"></Definition>
                   <Caption>Nettles</Caption>
@@ -11217,7 +11217,7 @@
           <SubHeading />
           <LanguageSets />
           <Paragraphs>
-            <Paragraph><Image Id="darnelPTZ-0049_grass"/>Darnel grass grows annually throughout Palestine and reaches 30–60 centimeters (1–2 feet) high.</Paragraph>
+            <Paragraph><Image Id="WEB-0175_darnel_grass"/>Darnel grass grows annually throughout Palestine and reaches 30–60 centimeters (1–2 feet) high.</Paragraph>
           </Paragraphs>
         </Section>
         <Section Type="entry" Content="other">
@@ -11245,10 +11245,10 @@
                   <Caption>Darnel grass, botanical illustration</Caption>
                   <Description />
                 </BibleImage>
-                <BibleImage Type="ILL" Id="PTZ-0049_grass">
-                  <Collection>PRITZ</Collection>
+                <BibleImage Type="ILL" Id="WEB-0175_darnel_grass">
+                  <Collection>WEB</Collection>
                   <Path>marble-images-flora-fauna-realia\FAUNA</Path>
-                  <FileName>PTZ-0049_grass.jpg</FileName>
+                  <FileName>WEB-0175_darnel_grass.jpg</FileName>
                   <Copyright>H. Zell (Wikimedia Commons)</Copyright>
                   <Definition Id="" LanguageCode="en"></Definition>
                   <Caption>Darnel grass</Caption>

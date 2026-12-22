@@ -22,7 +22,7 @@
     <Sections>
         <Section>
           <Paragraphs>
-            <Paragraph><Image Id="FFR_map_hant"/>聖經既是一部歷史文獻，也是一部文學著作，這種兩重性體現在聖經的每章每節之中，使得聖經翻譯者處於兩難的境地。經文的歷史性把翻譯者推向逐字逐句對應的形式對等翻譯方法。然而，經文的文學性和修辭又把翻譯者引向文學、修辭和詩學對等的翻譯方法，意思是，使讀者產生與閱讀原作相同的情感反應。要獲得這個效果，翻譯者往往需要大刀闊斧地調整語句結構和表達方式。這裡沒有「皆大歡喜的中庸之道」，只有各種讓人不滿意的翻譯方法，或者更確切地說，只有對譯本的歷史性處理或文學性處理滿腹牢騷的讀者！</Paragraph>
+            <Paragraph>聖經既是一部歷史文獻，也是一部文學著作，這種兩重性體現在聖經的每章每節之中，使得聖經翻譯者處於兩難的境地。經文的歷史性把翻譯者推向逐字逐句對應的形式對等翻譯方法。然而，經文的文學性和修辭又把翻譯者引向文學、修辭和詩學對等的翻譯方法，意思是，使讀者產生與閱讀原作相同的情感反應。要獲得這個效果，翻譯者往往需要大刀闊斧地調整語句結構和表達方式。這裡沒有「皆大歡喜的中庸之道」，只有各種讓人不滿意的翻譯方法，或者更確切地說，只有對譯本的歷史性處理或文學性處理滿腹牢騷的讀者！</Paragraph>
             <Paragraph>聖經中表示樹木和花草的詞語也逃不過這種兩難。翻譯者必須要問的第一個問題是：這個詞語的直接上下文主要是「修辭性的」還是「非修辭性的」？我們這裡說「主要」的原因是有些經文很難分類。我們用「非修辭性」而不用「歷史性」的說法，是因為後者涉及一個複雜的問題，就是在古代文獻的語境中什麼是「歷史」。</Paragraph>
             <Paragraph>翻譯者的工作之一是處理術語，具體來說，是決定使用讀者熟悉的表達方式來翻譯這些術語（「歸化翻譯」），還是保留一點外來的奇特性（「異化翻譯」）。度量衡單位就是一個典型的例子。當聖經翻譯者將猶太人的「肘」轉換成英制的呎或吋（或者公制單位），他是在使用讀者熟悉的度量衡單位將經文「歸化」；然而如果翻譯者保留用「肘」，這種做法就是將經文「異化」。中文聖經譯本在許多情況下保留了「肘」。當翻譯者使用"figi"（來自英文"fig"，中譯「無花果」）一詞而沒有使用當地的對等詞，就是將經文「異化」。整個譯本的「陌生感」的程度，是由度量衡、詞彙，甚至語法結構的歸化或異化數量積累來決定的。</Paragraph>
             <Paragraph>在20世紀中期發展起來的「動態／功能對等」聖經翻譯運動引入了一個新思維，就是「上帝說你的語言」。激進的歸化翻譯成為主流。可是，聖經翻譯理論不斷變化，現在的觀點是：「異化」並不像人們從前以為的那樣不濟。過度歸化的譯文被視為誤導甚或矯情，就像對孩子說話似的。但是，什麼程度的歸化最為合宜呢？這取決於利益相關者想要什麼。誰是利益相關者呢？出版商固然是其一，然而長遠來說，譯本的潛在讀者才是更重要的利益相關者。</Paragraph>
@@ -31,17 +31,6 @@
             <Paragraph>然而，我們也講求實際，因此刻意地強調要有規範；對於一部分學習翻譯的人來說，做到規範是很不容易的事。我們主要面向那些採納「動態／功能對等」翻譯方法的翻譯者，並傾向於嚴肅對待修辭和體栽。</Paragraph>
             <Paragraph>出版商製訂了「風格指南」，因為認識到他們製訂拼寫、用字、格式和風格的一套規則可使出版物達到一定程度的一致性，並且也明白不同出版商的規則可能是不同的。同樣地，我們提倡使用前後一致的翻譯方法，但並不認為我們關於聖經專門用語的翻譯建議是任何人必須遵從的。我們只是說，如果翻譯者採納這些建議，則譯作符合21世紀初主流學術對聖經翻譯的觀念。</Paragraph>
           </Paragraphs>
-              <BibleImages>
-                <BibleImage Type="ILL" Id="FFR_map_hant">
-                  <Collection />
-                  <Path>marble-images-flora-fauna-realia\FAUNA</Path>
-                  <FileName>FFR_map_hant.jpg</FileName>
-                  <Copyright>© Robert Koops</Copyright>
-                  <Definition Id="" LanguageCode="zh-Hant"></Definition>
-                  <Caption>聖經時期聖地的生境</Caption>
-                  <Description />
-                </BibleImage>
-              </BibleImages>
         </Section>
     </Sections>
   </ThemLex_Entry>
@@ -116,13 +105,24 @@
     <Sections>
         <Section>
           <Paragraphs>
-            <Paragraph>希伯來文 <i>ya‘ar</i> （意為「森林」）在舊約（包括次經）中出現了大約60次，說明古時的以色列盛產樹木。植物學家區分了生長茂密的「森林」和生長不大茂密的「林地」兩個名詞。赫珀（Hepper）認為，黎巴嫩過去可能曾有真正的森林，而聖地可能曾有「林地」或「疏林」，但檉柳林和楊樹林比較茂密，《耶利米書》將其描述為「約旦河邊的叢林」。沙崙平原曾有大片的橡樹林覆蓋，而在山地，杉樹、松樹、柏樹和希臘杜松曾十分繁茂。高地曾生長著其他喬木和灌木，有香柏樹、柏樹、杉樹、常春藤、月桂樹、地中海莢蒾、桃金娘、橡樹、松樹和香櫞樹。有些樹在溪邊生長旺盛，如懸鈴樹、夾竹桃、楊樹、榆樹和柳樹等。</Paragraph>
+            <Paragraph><Image Id="FFR_map_hant" />希伯來文 <i>ya‘ar</i> （意為「森林」）在舊約（包括次經）中出現了大約60次，說明古時的以色列盛產樹木。植物學家區分了生長茂密的「森林」和生長不大茂密的「林地」兩個名詞。赫珀（Hepper）認為，黎巴嫩過去可能曾有真正的森林，而聖地可能曾有「林地」或「疏林」，但檉柳林和楊樹林比較茂密，《耶利米書》將其描述為「約旦河邊的叢林」。沙崙平原曾有大片的橡樹林覆蓋，而在山地，杉樹、松樹、柏樹和希臘杜松曾十分繁茂。高地曾生長著其他喬木和灌木，有香柏樹、柏樹、杉樹、常春藤、月桂樹、地中海莢蒾、桃金娘、橡樹、松樹和香櫞樹。有些樹在溪邊生長旺盛，如懸鈴樹、夾竹桃、楊樹、榆樹和柳樹等。</Paragraph>
             <Paragraph>許多個世紀以來，樹木一直與各種力量激烈抗爭。雖然自然火災燒毀了大片樹林，但樹木最大的敵人其實是人類。人類有計劃地砍伐森林以獲取木柴、木料，以及生產石灰和木炭。20世紀初，土耳其人徹底毀滅了當地的橡樹，他們把橡木當作火車的燃料，並徵收樹稅，致使人們為避稅而砍掉了自己的橡樹！</Paragraph>
             <Paragraph>樹木有時也會反擊。在沙崙平原，當原有的胭脂蟲橡樹在阿拉伯時期（800—1400年）被砍伐殆盡後，他泊橡樹取而代之。今天，酒榨和油榨的遺跡殘留在森林中，說明大自然偶爾也能勝過破壞的力量。但是，森林和林地最終還是輸給了農耕和畜牧業：綿羊和山羊抑制了樹木的再生，不斷增長的人口需要越來越多的耕地，化肥甚至讓漫長的再生過程無法開始。所幸許多地方建立了自然保護區，我們才得以一窺聖地的森林和林地在若干世紀前可能是什麼樣子。</Paragraph>
             <Paragraph>希伯來文 <i>midbar</i> 意為「曠野」或「沙漠」，在舊約中出現了270多次，頻率幾乎是 <i>ya‘ar</i> （「森林」）的5倍。 <i>Midbar</i> 大多出現在講述以色列人「曠野經歷」的摩西五經。之後，提到 <i>midbar</i> 的經文常常是追憶雅各的後裔出埃及和在西奈曠野漂流的經歷。在那些漫長的年月裡，他們認識了許多沙漠樹種，這些樹種都被記載在聖經中，比如金合歡樹、羅騰樹、枸杞、棗椰樹、杜松、檉柳、篤耨香樹和安息香樹。他們應該也認識許多聖經中沒有記載的樹木。以色列人攻取迦南後，國土的南部被稱為 <i>Negev</i> （「尼革夫」；意為「乾旱的」），該詞也成為「曠野」的同義詞。住在那裡的猶太人熟知那地的植物，並賴以為生。</Paragraph>
             <Paragraph>本章將討論生長在聖地非農耕區的26種喬木和灌木。前文已經提到森林、溪邊和曠野的樹木，這裡我們還將談到從外地引進的兩種樹木，即非洲的黑檀和印度的檀香木。</Paragraph>
             <Paragraph>關於這些野生樹木的辨識，植物學家至少對其中的一半能夠達成一致。針葉樹（松樹、杉樹、柏樹、香柏樹）是一個特殊問題，學者仍有許多爭論，至今沒有共識。根據祖海里（Zohary）等人的意見，我們建議將希伯來文 <i>berosh</i> 理解為一個包含基利家杉樹、希臘杜松和柏樹的統稱。關於溪邊的樹木和安息香樹，也存在相當大的不確定性。</Paragraph>
           </Paragraphs>
+              <BibleImages>
+                <BibleImage Type="ILL" Id="FFR_map_hant">
+                  <Collection />
+                  <Path>marble-images-flora-fauna-realia\FAUNA</Path>
+                  <FileName>FFR_map_hant.jpg</FileName>
+                  <Copyright>© Robert Koops</Copyright>
+                  <Definition Id="" LanguageCode="zh-Hant"></Definition>
+                  <Caption>聖經時期聖地的生境</Caption>
+                  <Description />
+                </BibleImage>
+              </BibleImages>
         </Section>
     </Sections>
   </ThemLex_Entry>
@@ -7431,7 +7431,7 @@
           <LanguageSets />
           <Paragraphs>
             <Paragraph>薑草（第二種解釋）為叢生植物，高度超過1米（3英呎），並且像劍草一樣有堅硬的葉子。人們通過煮沸和蒸餾葉子來提取油脂。</Paragraph>
-            <Paragraph><Image Id="calamus-alt"/>菖蒲（第三種解釋）是一種蘆葦，長著堅硬的葉子，莖上的綠色花序特別顯眼，可以長到約50厘米（20英吋）高。</Paragraph>
+            <Paragraph>菖蒲（第三種解釋）是一種蘆葦，長著堅硬的葉子，莖上的綠色花序特別顯眼，可以長到約50厘米（20英吋）高。</Paragraph>
           </Paragraphs>
         </Section>
         <Section Type="entry" Content="other">
@@ -9909,7 +9909,7 @@
           <SubHeading />
           <LanguageSets />
           <Paragraphs>
-            <Paragraph><Image Id="WEB-0084_bottlegourd"/>在非洲和亞洲的溫帶和熱帶地區，翻譯者應該很容易找到表示葫蘆的詞語。葫蘆在法國稱為<i>courge bouteille</i> ，在葡萄牙稱為<i>abo­bora-carneira</i> 或<i>cabaco</i> ，在拉丁美洲稱為<i>calabaza</i> 或<i>cogorda</i> ，在中國稱為「匏瓜」，在印度稱為<i>lauki</i> ，在印度尼西亞稱為<i>labu</i> ，在日本稱為<i>hyotan</i> 或<i>yugao</i> ，在馬來西亞稱為<i>labu ayer</i> ，在菲律賓稱為<i>upo</i> ，在斯里蘭卡稱為<i>diya labu</i> ，在泰國稱為<i>buap khaus</i> ，在越南稱為<i>bau</i> 。</Paragraph>
+            <Paragraph>在非洲和亞洲的溫帶和熱帶地區，翻譯者應該很容易找到表示葫蘆的詞語。葫蘆在法國稱為<i>courge bouteille</i> ，在葡萄牙稱為<i>abo­bora-carneira</i> 或<i>cabaco</i> ，在拉丁美洲稱為<i>calabaza</i> 或<i>cogorda</i> ，在中國稱為「匏瓜」，在印度稱為<i>lauki</i> ，在印度尼西亞稱為<i>labu</i> ，在日本稱為<i>hyotan</i> 或<i>yugao</i> ，在馬來西亞稱為<i>labu ayer</i> ，在菲律賓稱為<i>upo</i> ，在斯里蘭卡稱為<i>diya labu</i> ，在泰國稱為<i>buap khaus</i> ，在越南稱為<i>bau</i> 。</Paragraph>
             <Paragraph>如果當地人們唯一熟知的葫蘆是圓球形的，那麼提供插圖會有助於讀者理解，或者可以在腳註中描述我們所知的聖地葫蘆的特殊形狀。葫蘆與<s>01200403900034</s> 提到的野瓜是近緣物種，這種野瓜使一群先知發生食物中毒（參<l target="FLORA:5.2.6">5.2.6 野瓜（柯羅辛、苦西瓜、藥西瓜）（wild gourd [colocynth, egusi, bitter apple]）</l> ）。對於<s>03200400600010</s> 中的「葫蘆」（"gourd"；<a>KJV</a> 、<a>REB</a> ），現在認為該植物是蓖麻（參<l target="FLORA:4.2.2">4.2.2 蓖麻 (castor oil plant [castor bean plant])</l> ）。</Paragraph>
           </Paragraphs>
               <BibleImages>
@@ -9927,15 +9927,6 @@
                   <Path>marble-images-flora-fauna-realia\FAUNA</Path>
                   <FileName>WEB-0083_bottlegourd.jpg</FileName>
                   <Copyright>Hyunjung Kim (Wikimedia Commons)</Copyright>
-                  <Definition Id="" LanguageCode="zh-Hant"></Definition>
-                  <Caption>葫蘆</Caption>
-                  <Description />
-                </BibleImage>
-                <BibleImage Type="ILL" Id="WEB-0084_bottlegourd">
-                  <Collection>WEB</Collection>
-                  <Path>marble-images-flora-fauna-realia\FAUNA</Path>
-                  <FileName>WEB-0084_bottlegourd.jpg</FileName>
-                  <Copyright>Muséum de Toulouse (Wikimedia Commons)</Copyright>
                   <Definition Id="" LanguageCode="zh-Hant"></Definition>
                   <Caption>葫蘆</Caption>
                   <Description />

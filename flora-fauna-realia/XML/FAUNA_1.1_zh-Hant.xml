@@ -4875,7 +4875,7 @@
           <SubHeading />
           <LanguageSets />
           <Paragraphs>
-            <Paragraph><Image Id="PrairieWEB-0184_dogs"/>敘利亞鼴鼠是一種灰色的嚙齒動物，體長可達20厘米（8英吋），嘴巴前部有凸出來的大門牙。牠們幾乎完全在地下生活，用大門牙和扁平的前爪在地下挖掘地道，不時把多餘的土壤推到地面上，形成一個個小堆，也因此暴露了自己的蹤跡。敘利亞鼴鼠的眼睛看不見東西，以樹根為食。</Paragraph>
+            <Paragraph><Image Id="WEB-0733_prairie_dogs"/>敘利亞鼴鼠是一種灰色的嚙齒動物，體長可達20厘米（8英吋），嘴巴前部有凸出來的大門牙。牠們幾乎完全在地下生活，用大門牙和扁平的前爪在地下挖掘地道，不時把多餘的土壤推到地面上，形成一個個小堆，也因此暴露了自己的蹤跡。敘利亞鼴鼠的眼睛看不見東西，以樹根為食。</Paragraph>
           </Paragraphs>
         </Section>
         <Section Type="entry" Content="translation">
@@ -4896,10 +4896,10 @@
                   <Caption>田鼠</Caption>
                   <Description />
                 </BibleImage>
-                <BibleImage Type="ILL" Id="PrairieWEB-0184_dogs">
-                  <Collection />
+                <BibleImage Type="ILL" Id="WEB-0733_prairie_dogs">
+                  <Collection>WEB</Collection>
                   <Path>marble-images-flora-fauna-realia\FAUNA</Path>
-                  <FileName>PrairieWEB-0184_dogs.jpg</FileName>
+                  <FileName>WEB-0733_prairie_dogs.jpg</FileName>
                   <Copyright>Pixabay</Copyright>
                   <Definition Id="" LanguageCode="zh-Hant"></Definition>
                   <Caption>黑尾土撥鼠</Caption>
