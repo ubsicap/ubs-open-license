@@ -54,6 +54,16 @@ class Conversion(unittest.TestCase):
             shown = "".join(t["text"] + t["after"] for u in TEXTS.units("UBSGNT5", ref) for t in u)
             self.assertEqual(shown, "".join(u[0] for v in TEXTS.old_units("UBSGNT5", ref) for u in v))
 
+    def test_words_are_separated(self):
+        """MACULA lacks the space between some words, e.g. in the Decalogue."""
+        shown = lambda ref: ["".join(t["text"] + t["after"] for t in u) for u in TEXTS.units("MACULA", ref)]
+        self.assertEqual([len(shown(r)) for r in ("EXO 20:6", "DEU 5:10")], [6, 6])
+        self.assertIn("\u05be", "".join(shown("DEU 5:13")))        # a missing maqqef
+        for verse, units in TEXTS.macula.items():                 # a unit holds several words only with maqqef
+            for u in units:
+                for a, b in zip(u, u[1:]):
+                    self.assertTrue(a["after"] or a["id"][:11] == b["id"][:11], verse)
+
     def test_references(self):
         self.assertEqual(parse_ref("LUK 6:27-28,35"), ["LUK 6:27", "LUK 6:28", "LUK 6:35"])
         for bad in ("GEN 1", "gen 1:1", "GEN 1:5-2", "GEN 1:1; 2"):

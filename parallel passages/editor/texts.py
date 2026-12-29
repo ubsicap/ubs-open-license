@@ -106,7 +106,8 @@ def _split_units(raw):
 class Texts:
     def __init__(self, config=None):
         c = config or load_config()
-        self.macula, self.token = self._load_macula(c["macula_tsv"])
+        morphemes = self._load_macula(c["macula_tsv"])
+        self.token = {t["id"]: t for _, _, t in morphemes}
         self.marble_to_macula = defaultdict(list)
         with open(c["macula_marble_map"], encoding="utf-8") as f:
             next(f)
@@ -116,6 +117,7 @@ class Texts:
                     self.marble_to_macula[m] += re.findall(r"[a-z]\d{12}\w*", a)
         # The Hebrew files wrap phrases in [ ]; these are not part of the text.
         self.hebrew_raw = {r: re.sub(r"[\[\]]", "", x) for r, x in _verse_lines(c["hebrew_dir"])}
+        self.macula = self._group_macula(morphemes)
         self.greek_raw = dict(_verse_lines(c["greek_dir"]))
         # verses followed by a section heading: the next verse opens with a section anchor
         order = list(self.greek_raw)
@@ -126,23 +128,50 @@ class Texts:
 
     @staticmethod
     def _load_macula(path):
-        verses, tokens = defaultdict(list), {}
+        """All morphemes in order, as (verse, word reference, token)."""
+        out = []
         with open(path, encoding="utf-8") as f:
             col = {n: i for i, n in enumerate(next(f).rstrip("\n").split("\t"))}
             I, R, T, A, L, G = (col[n] for n in ("xml:id", "ref", "text", "after", "lemma", "gloss"))
-            new = {}
             for line in f:
                 x = line.rstrip("\n").split("\t")
-                if not x[T].strip():           # an article absorbed by a preposition: no text of its own
-                    continue
-                ref = x[R].split("!")[0]
-                if new.get(ref, True):
-                    verses[ref].append([])
-                t = {"id": x[I], "text": x[T], "after": x[A].strip(" "), "lemma": x[L], "gloss": x[G]}
-                verses[ref][-1].append(t)
-                tokens[x[I]] = t
-                new[ref] = x[A] != "" and "\u05be" not in x[A]
-        return dict(verses), tokens
+                if x[T].strip():               # else an article absorbed by a preposition: no text of its own
+                    out.append((x[R].split("!")[0], x[R], {"id": x[I], "text": x[T], "after": x[A],
+                                                           "lemma": x[L], "gloss": x[G]}))
+        return out
+
+    def _group_macula(self, morphemes):
+        """{verse: units}. MACULA lacks the space or maqqef between some words (most of the Decalogue, and
+        some 700 other places); it is then taken from the MARBLE Hebrew."""
+        verses = defaultdict(list)
+        anchors = defaultdict(list)
+        for m, ids in self.marble_to_macula.items():
+            for i in ids:
+                anchors[i].append(m)
+        new = True
+        for n, (verse, word, t) in enumerate(morphemes):
+            following = morphemes[n + 1] if n + 1 < len(morphemes) else (None, None, None)
+            if not t["after"] and following[0] == verse and following[1] != word:
+                t["after"] = self._separator(verse, anchors[t["id"]], anchors[following[2]["id"]])
+            if new or not verses[verse]:
+                verses[verse].append([])
+            verses[verse][-1].append(t)
+            new = t["after"] != "" and "\u05be" not in t["after"]
+            t["after"] = t["after"].strip(" ")
+        return dict(verses)
+
+    def _separator(self, verse, left, right):
+        """What MARBLE has after a word: maqqef, paseq or a space."""
+        raw = self.hebrew_raw.get(verse, "")
+        for m in left:
+            found = re.search(rf'<a name="{m}"[^>]*>([^<]*)</a>([^<]*)', raw)
+            if found:
+                mark = found[1] if m in right else found[2]      # one name can hold both words
+                if "\u05be" in mark:
+                    return "\u05be"
+                if "\u05c0" in mark:
+                    return "\u05c0"
+        return " "
 
     def lxx_ref(self, ref):
         x = self.versification.get(ref, {}).get("lxx")
