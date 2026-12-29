@@ -1,0 +1,3 @@
+config.local.json
+backups/
+__pycache__/

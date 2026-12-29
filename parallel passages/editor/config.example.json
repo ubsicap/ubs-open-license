@@ -1,0 +1,9 @@
+{
+  "macula_tsv": "C:/Github/macula-hebrew/WLC/tsv/macula-hebrew.tsv",
+  "macula_marble_map": "C:/Github/macula-hebrew/mappings/tsv/macula_to_marble_map.tsv",
+  "hebrew_dir": "C:/Github/marble-texts/HEB",
+  "greek_dir": "C:/Github/marble-texts/GRK",
+  "lxx_dir": "C:/path/to/resources/LXXM",
+  "versification": "C:/Github/dictionary-localization/sdbh-editor/versification.json",
+  "port": 8798
+}

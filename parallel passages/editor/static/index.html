@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parallel Passages Editor</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>Parallel Passages</h1>
+  <span class="legend"><b class="s0">no match</b><b class="s1">partial</b><b class="s2">full</b></span>
+  <span class="grow"></span>
+  <span id="status" role="status"></span>
+  <button id="new">New passage…</button>
+  <button id="undo" disabled title="Undo the last change (Ctrl+Z)">Undo</button>
+  <button id="export" title="Write ParallelPassages-old-format.xml, in the old word division">Export old format</button>
+  <button id="reload" title="Read the file again from disk">Reload file</button>
+</header>
+<main>
+  <nav>
+    <div class="tools">
+      <input id="find" type="search" placeholder="GEN, GEN 1 or GEN 1:27" aria-label="Find a reference">
+      <select id="kind" aria-label="Kind of passage">
+        <option value="">All passages</option>
+        <option value="ot">Within the Old Testament</option>
+        <option value="quote">Old Testament in the New</option>
+        <option value="nt">Within the New Testament</option>
+      </select>
+      <select id="check" aria-label="Review">
+        <option value="">Reviewed or not</option>
+        <option value="any">Anything to review</option>
+        <option value="length">Length did not fit</option>
+        <option value="unmatched">Word not linked</option>
+        <option value="partial">Partial, by whole word</option>
+      </select>
+      <div id="count"></div>
+    </div>
+    <ol id="list"></ol>
+  </nav>
+  <section id="passage"><p class="empty">Choose a passage on the left.</p></section>
+</main>
+<footer>Click a word part to change its match, Shift+click for the whole word. With the mouse on a part:
+  <kbd>0</kbd> <kbd>1</kbd> <kbd>2</kbd> set the match, <kbd>L</kbd> starts a new line. <kbd>Alt</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd>: previous or next passage.</footer>
+<script src="/app.js"></script>
+</body>
+</html>
