@@ -11391,6 +11391,18 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
             <s>L07101402400018</s> ：希臘文<i>passalos</i> 指的是帳棚的橛子。希伯來文版本的《次經‧便西拉智訓》（《思》《德訓篇》）中有一個詞，只要略微修改該詞中一個字母的一部分，便指「帳棚的繩子」或「帳棚的橛子」。無論哪一種讀法，經文基本的意思都沒有改變；<a>GNT</a> 的譯法很好，英文意為：「盡可能靠近她的房子來安營。」如果翻譯者想保留帳棚和房子的比喻，可以譯為，「他把帳棚固定在她房子的牆上。」</Paragraph>
         </Paragraphs>
         <BibleImages>
+          <BibleImage Id="WEB-0411_loop_in_rope_hant">
+            <FileName>WEB-0411_loop_in_rope_hant.png</FileName>
+            <Collection>WEB</Collection>
+            <Copyright>Source unknown</Copyright>
+            <Caption>橛子、繩環</Caption>
+          </BibleImage>
+          <BibleImage Id="WEB-0412_tent_pegs_hant">
+            <FileName>WEB-0412_tent_pegs_hant.png</FileName>
+            <Collection>WEB</Collection>
+            <Copyright>Don Ellens, The Tabernacle of Israel, Harris, Jones 1888, Public domain</Copyright>
+            <Caption>帳棚橛</Caption>
+          </BibleImage>
         </BibleImages>
       </Section>
     </Sections>
@@ -14969,6 +14981,12 @@ L07800700100040 L07800703700056 L07800901100030 L08000600300008 L08000600600020 
             <Collection>UBS</Collection>
             <Copyright>Howard Hatton in The Bible Translator © United Bible Societies 1991; Ray Pritz</Copyright>
             <Caption>帳幕的支架和底座</Caption>
+          </BibleImage>
+          <BibleImage Id="UBS-0022_tabernacle_frame_hant">
+            <FileName>UBS-0022_tabernacle_frame_hant.jpg</FileName>
+            <Collection>UBS</Collection>
+            <Copyright>Howard Hatton in The Bible Translator © United Bible Societies 1991</Copyright>
+            <Caption>帳幕支架</Caption>
           </BibleImage>
         </BibleImages>
       </Section>

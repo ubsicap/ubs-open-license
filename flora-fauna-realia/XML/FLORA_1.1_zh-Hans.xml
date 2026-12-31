@@ -1534,7 +1534,7 @@
           <SubHeading />
           <LanguageSets />
           <Paragraphs>
-            <Paragraph><Image Id="PTZ-0105_oleander_flowers"/>夹竹桃（学名<i>Nerium oleander</i> ）遍布以色列地，从迦密山一直到约旦河谷，尤其是大雨过后涨满水的河床边上。现在，夹竹桃成为十分受欢迎的花园灌木。即便是约旦河东边的干旱地区，也盛产夹竹桃。祖海里认为，<s>08200902600022</s> 中的地名"阿达特"（Ardat）与现代希伯来文<i>harduf</i> 一词有关联，后者指的是夹竹桃灌木。赫珀等人认为，<s>07102401400018</s> 和<s>07103901300016</s> 中的希腊文<i>rodon</i> 指的是夹竹桃，但少数人认为<i>rodon</i> 是腓尼基玫瑰（参<l target="FLORA:6.1.5">6.1.5 郁金香（山地郁金香，"沙仑的玫瑰"）（tulip [mountain tulip, "rose of sharon"]）</l> ）。<a>RSV</a> 将这些经文中的<i>rodon</i> 译作"rose"（"玫瑰"）。对于<s>00302304001000</s> 中的希伯来文<i>‘aravah</i> ，<a>RSV</a> 将其译作"willows"（"柳树"）；有些学者确信是夹竹桃，但并没有确凿的证据。</Paragraph>
+            <Paragraph><Image Id="PTZ-0104_oleander_flowers"/>夹竹桃（学名<i>Nerium oleander</i> ）遍布以色列地，从迦密山一直到约旦河谷，尤其是大雨过后涨满水的河床边上。现在，夹竹桃成为十分受欢迎的花园灌木。即便是约旦河东边的干旱地区，也盛产夹竹桃。祖海里认为，<s>08200902600022</s> 中的地名"阿达特"（Ardat）与现代希伯来文<i>harduf</i> 一词有关联，后者指的是夹竹桃灌木。赫珀等人认为，<s>07102401400018</s> 和<s>07103901300016</s> 中的希腊文<i>rodon</i> 指的是夹竹桃，但少数人认为<i>rodon</i> 是腓尼基玫瑰（参<l target="FLORA:6.1.5">6.1.5 郁金香（山地郁金香，"沙仑的玫瑰"）（tulip [mountain tulip, "rose of sharon"]）</l> ）。<a>RSV</a> 将这些经文中的<i>rodon</i> 译作"rose"（"玫瑰"）。对于<s>00302304001000</s> 中的希伯来文<i>‘aravah</i> ，<a>RSV</a> 将其译作"willows"（"柳树"）；有些学者确信是夹竹桃，但并没有确凿的证据。</Paragraph>
           </Paragraphs>
         </Section>
         <Section Type="entry" Content="description">
@@ -1553,10 +1553,10 @@
             <Paragraph>夹竹桃隶于夹竹桃属（学名<i>Nerium</i> ），其中包括多个树种，分布地区从地中海一直到日本。该属归在夹竹桃科（拉丁文Apocynaceae），这是个涵盖许多植物的大科，该科植物遍布非洲和亚洲各地。但同科的其他属，如丝胶树属（学名<i>Funtumia</i> ）、飘香藤属（<i>Mandevilla</i> ）、同心结属（<i>Parsonsia</i> ）、羊角拗属（<i>Strophanthus</i> ）的差异很大，对翻译没有帮助。</Paragraph>
           </Paragraphs>
               <BibleImages>
-                <BibleImage Type="ILL" Id="PTZ-0105_oleander_flowers">
+                <BibleImage Type="ILL" Id="PTZ-0104_oleander_flowers">
                   <Collection>PRITZ</Collection>
                   <Path>marble-images-flora-fauna-realia\FAUNA</Path>
-                  <FileName>PTZ-0105_oleander_flowers.jpg</FileName>
+                  <FileName>PTZ-0104_oleander_flowers.jpg</FileName>
                   <Copyright>Ray Pritz (UBS)</Copyright>
                   <Definition Id="" LanguageCode="zh"></Definition>
                   <Caption>夹竹桃</Caption>
