@@ -28,8 +28,9 @@ This is a collection of almost 200 files in SVG and GeoJSON formats containing t
 | `references` | The Bible references in Dr. Ritmeyer's description of that map, in the order he gives them |
 | `description` | His description of the map: the route, the places on it and the passages |
 | `event_references` | The Bible references in the storyline of the event. Use these when `references` is empty |
+| `passages` | The verses where the journey itself is told, for every route |
 
-References are written with the three-letter USFM book codes and English (KJV) versification, one passage at a time and separated by semicolons, for example `2SA 8:2; 2SA 8:3; 2SA 8:5` or `2KI 18:13-19:8`. A reference to a whole chapter (`GEN 26`) is a chapter heading in the description. The references were taken from the descriptions as written. A description may also cite a passage that is only background to the route, such as a place's earlier history.
+References are written with the three-letter USFM book codes and English (KJV) versification, one passage at a time and separated by semicolons, for example `2SA 8:2; 2SA 8:3; 2SA 8:5` or `2KI 18:13-19:8`. A reference to a whole chapter (`GEN 26`) is a chapter heading in the description. The references were taken from the descriptions as written. A description may also cite a passage that is only background to the route, such as a place's earlier history. `passages` leaves such background out, and is in the order of the Bible.
 
 Some routes need a note:
 
