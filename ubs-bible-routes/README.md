@@ -22,7 +22,7 @@ This is a collection of almost 200 files in SVG and GeoJSON formats containing t
 | Column | Content |
 |---|---|
 | `route` | The route's file name without extension, as in `GeoJsonRoutes` and `SVG-Routes` |
-| `geojson`, `svg` | The route's files (`213. Seven Churches of Revelation` has only an SVG) |
+| `geojson`, `svg` | The route's files |
 | `event` | The Bible event or events whose map shows the route, numbered as in `metadata.csv` |
 | `map` | The name Dr. Ritmeyer gave the map that the route was drawn for |
 | `references` | The Bible references in Dr. Ritmeyer's description of that map, in the order he gives them |
@@ -37,5 +37,6 @@ Some routes need a note:
 - `151. Gedaliah` is map 152 in the descriptions.
 - `199b. Paul to Tarsus` is the last stage of map 199b, Paul's voyage from Caesarea to Tarsus (`ACT 9:30`).
 - `170b. Storm` is the map *Storm* and `202. First Missionary Journey` the map *1st Missionary Journey*.
+- `213. Seven Churches of Revelation.geojson` was rebuilt from its SVG, which was the only file of this route. The line was placed by fitting it to the seven cities and Patmos, and lies within 1–4 km of each.
 - `023. Beersheba to Haran` is used in two events: Abraham's servant going to Haran (Gen 24) and Jacob going to Haran (Gen 28).
 
